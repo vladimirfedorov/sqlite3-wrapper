@@ -207,7 +207,7 @@ Console:
 
 ## insert(table, row, callback)
 - **table**: table name
-- **row**: an object to insert to the database, e. g. `{username: "John", password: "12345"}`
+- **row**: an object to insert to the database, e. g. `{username: "John", password: "12345"}`; an empty object `{}` inserts a row of default values
 - **callback** - (error, id)
     - **error**: `sqlite3` error
     - **id**: id of the new row created, 0 if error
